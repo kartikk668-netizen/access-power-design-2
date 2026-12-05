@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 170" role="img" aria-labelledby="title desc">
+<title id="title">APS Access Power Solution</title><desc id="desc">APS logo with lightning bolt and UPS, batteries, sales, services and repairs lettering.</desc>
+<g fill="#082b62">
+<path d="M195 16h31v70h-31zM232 16h31v70h-31zM269 16h31v70h-31z" opacity="0"/>
+<text x="260" y="82" text-anchor="middle" font-family="Arial,sans-serif" font-size="82" font-weight="900" letter-spacing="-7">APS</text>
+</g>
+<path d="M239 50l-27 38h19l-12 30 45-51h-21l13-17z" fill="#08a6e5"/>
+<path d="M87 112 C120 155 405 158 453 111" fill="none" stroke="#079cdb" stroke-width="7" stroke-linecap="round"/>
+<path d="M87 112 C95 98 109 89 126 83" fill="none" stroke="#079cdb" stroke-width="5" stroke-linecap="round"/>
+<g fill="#082b62" font-family="Arial,sans-serif" font-weight="800" font-size="17">
+<text x="125" y="126">UPS</text><text x="181" y="126">BATTERIES</text><text x="290" y="126">SALES</text><text x="353" y="126">SERVICES &amp; REPAIRS</text>
+</g>
+<path d="M165 116v16M278 116v16M340 116v16" stroke="#079cdb" stroke-width="2"/>
+</svg>

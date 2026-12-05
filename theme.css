@@ -630,3 +630,6 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
  .product-visual{height:210px}
  .hero-bottom span:nth-child(2){display:none}
 }
+
+/* APS visiting-card logo */
+.brand{display:flex;align-items:center;min-width:0}.aps-logo{display:block;width:clamp(150px,17vw,218px);height:auto;max-height:68px;object-fit:contain;background:#f4f7fb;border-radius:3px;padding:2px}@media(max-width:680px){.aps-logo{width:154px;max-height:54px}}
